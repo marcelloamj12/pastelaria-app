@@ -115,6 +115,36 @@ export async function listarItensPedidosAdmin() {
 }
 
 
+// Busca os itens de UM pedido, para a tela de Detalhes do pedido.
+// Cartão: Detalhes do pedido no painel do admin (Adrian Rafa)
+export async function buscarItensDoPedidoAdmin(pedidoId) {
+  await verificarAdmin();
+
+  if (!pedidoId) {
+    throw new Error('Pedido não informado.');
+  }
+
+  const { data, error } = await supabase
+    .from('itens_pedido')
+    .select(`
+      id,
+      nome_produto,
+      quantidade,
+      preco_unitario,
+      subtotal,
+      observacao
+    `)
+    .eq('pedido_id', pedidoId)
+    .order('criado_em', { ascending: true });
+
+  if (error) {
+    throw new Error(error.message);
+  }
+
+  return data ?? [];
+}
+
+
 // Atualiza o status de um pedido, somente para admins
 
 export async function atualizarStatusPedido({ pedidoId, novoStatus }) {

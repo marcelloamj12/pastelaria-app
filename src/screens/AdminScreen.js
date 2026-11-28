@@ -32,12 +32,7 @@ const AREAS = [
   {
     rota: 'PedidosAdmin',
     titulo: 'Gerenciar pedidos',
-    descricao: 'Ver os pedidos e mudar o status',
-  },
-  {
-    rota: 'ItensPedidosAdmin',
-    titulo: 'Consultar itens dos pedidos',
-    descricao: 'O que foi pedido em cada pedido',
+    descricao: 'Ver os pedidos, os detalhes de cada um e mudar o status',
   },
 ];
 
