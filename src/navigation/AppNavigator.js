@@ -18,7 +18,7 @@ import LoginScreen from '../screens/LoginScreen';
 import AdminScreen from '../screens/AdminScreen';
 import ClientesAdminScreen from '../screens/ClientesAdminScreen';
 import PedidosAdminScreen from '../screens/PedidosAdminScreen';
-import ItensPedidosAdminScreen from '../screens/ItensPedidosAdminScreen';
+import DetalhesPedidoAdminScreen from '../screens/DetalhesPedidoAdminScreen';
 
 import { cores } from '../theme/theme';
 import { useCarrinho } from '../context/CarrinhoContext';
@@ -173,10 +173,10 @@ export default function AppNavigator() {
         />
 
         <Stack.Screen
-          name="ItensPedidosAdmin"
-          component={ItensPedidosAdminScreen}
+          name="DetalhesPedidoAdmin"
+          component={DetalhesPedidoAdminScreen}
           options={{
-            title: 'Itens dos Pedidos',
+            title: 'Detalhes do pedido',
           }}
         />
       </Stack.Navigator>
