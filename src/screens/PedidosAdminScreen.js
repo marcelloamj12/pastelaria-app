@@ -32,7 +32,7 @@ const STATUS_RETIRADA = [
 ];
 
 
-export default function PedidosAdminScreen() {
+export default function PedidosAdminScreen({ navigation }) {
   const [pedidos, setPedidos] = useState([]);
   const [carregando, setCarregando] = useState(true);
   const [erro, setErro] = useState(null);
@@ -145,6 +145,18 @@ export default function PedidosAdminScreen() {
               Total: R$ {Number(pedido.total).toFixed(2)}
             </Text>
 
+            {/* Abre os itens e os detalhes deste pedido (Adrian Rafa) */}
+            <TouchableOpacity
+              style={styles.botaoDetalhes}
+              onPress={() =>
+                navigation.navigate('DetalhesPedidoAdmin', { pedido })
+              }
+              accessibilityRole="button"
+              accessibilityLabel={`Ver detalhes do pedido ${pedido.numero}`}
+            >
+              <Text style={styles.textoBotaoDetalhes}>Ver detalhes</Text>
+            </TouchableOpacity>
+
           <View style={styles.listaStatus}>
   {(pedido.tipo === 'retirada'
     ? STATUS_RETIRADA
@@ -240,6 +252,22 @@ textoStatusSelecionado: {
   color: '#FFFFFF',
   fontWeight: 'bold',
 },
+
+  botaoDetalhes: {
+    alignSelf: 'flex-start',
+    marginTop: 12,
+    paddingVertical: 8,
+    paddingHorizontal: 14,
+    borderWidth: 1,
+    borderColor: '#D62828',
+    borderRadius: 8,
+  },
+
+  textoBotaoDetalhes: {
+    color: '#D62828',
+    fontSize: 14,
+    fontWeight: '700',
+  },
 
   erro: {
     color: 'red',
