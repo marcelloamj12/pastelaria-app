@@ -27,7 +27,7 @@ O cliente vê o cardápio por categorias, monta o carrinho, finaliza o pedido e 
 - Entra pela "Área do dono" com e-mail e senha
 - Depois do login vê só o Painel Administrativo, sem as telas da loja
 - Vê os pedidos e muda o status (recebido, em preparo, pronto, entregue)
-- Vê os clientes e os itens de cada pedido
+- Vê os clientes e abre os detalhes de cada pedido pelo botão "Ver detalhes" (itens, observações e totais)
 - Sai pelo botão "Sair", que fica no canto de cima de todas as telas do painel e volta para a loja
 
 O pagamento e o WhatsApp são **mock-up** (simulação), como combinado com o professor: o app registra a forma de pagamento escolhida, mas não faz cobrança real.
@@ -122,9 +122,9 @@ npx expo start -c
 | ---------- | ---------------- |
 | Marcello Vieira da Silva (líder) | Coordenação, Kanban, revisão e merge dos PRs, deploy no Vercel, testes, limpeza do código e documentação |
 | José Luiz | Identidade visual do Figma, categorias, telas do cliente, carregamento e mensagens de erro, Acompanhar pedido e Meus pedidos |
-| Adrian Rafael Estevarengo de Matos | Testes do banco com o cardápio real, revisão da RLS e conferência no banco, telas de login e de clientes do admin, painel do admin separado da loja |
+| Adrian Rafael Estevarengo de Matos | Testes do banco com o cardápio real, revisão da RLS e conferência no banco, telas de login e de clientes do admin, painel do admin separado da loja e tela Detalhes do pedido |
 | Antonio Neto | Carrinho com vários produtos, finalização, pedido confirmado, pagamento e WhatsApp (mock-up) |
-| Nicolas Rian Oliveira | Banco de dados, segurança (RLS), login do admin, serviços do painel, tela de pedidos do admin e histórico de pedidos |
+| Nicolas Rian Oliveira | Banco de dados, segurança (RLS), login do admin, serviços do painel, tela de pedidos do admin, primeira tela de itens dos pedidos e histórico de pedidos |
 
 ## 📋 Gerenciamento do projeto
 
